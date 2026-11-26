@@ -16,3 +16,10 @@ This repository contains all 10 Software Engineering lab experiments (EXP-01 to 
 | [EXP-08](./Experiments/EXP-08/README.md) | Sprint Backlog Prioritization with Kano & MoSCoW | 2 |
 | [EXP-09](./Experiments/EXP-09/README.md) | GitHub Forking & Feature Pull Request Workflow | 2 |
 | [EXP-10](./Experiments/EXP-10/README.md) | Git Branching & Merge Conflict Resolution | 3 |
+
+## Capstone Project
+
+- **Title:** Smart Expense Tracker with AI Spending Insights ([Capstone Folder](./Capstone/README.md))
+- [Capstone Report (PDF)](./Capstone/Smart_Expense_Tracker_Capstone_Report_Filled.pdf)
+- [Capstone Report (DOCX)](./Capstone/Smart_Expense_Tracker_Capstone_Report_Filled.docx)
+- [Capstone Presentation (PPTX)](./Capstone/SOFTWARE%20FINAL%20PPT.pptx)
