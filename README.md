@@ -23,3 +23,12 @@ This repository contains all 10 Software Engineering lab experiments (EXP-01 to 
 - [Capstone Report (PDF)](./Capstone/Smart_Expense_Tracker_Capstone_Report_Filled.pdf)
 - [Capstone Report (DOCX)](./Capstone/Smart_Expense_Tracker_Capstone_Report_Filled.docx)
 - [Capstone Presentation (PPTX)](./Capstone/SOFTWARE%20FINAL%20PPT.pptx)
+
+## Assignments (1–5)
+
+- [Assignments Overview](./Assignments/README.md)
+- [Assignment 1 (CO1) – Agile Delivery Strategy](./Assignments/CSA10_Software_Engineering_Assignment_1.pdf)
+- [Assignment 2 (CO2) – Requirements & Scalable Architecture](./Assignments/CSA10_Assignment2_Complete_Submission.pdf)
+- [Assignment 3 (CO3) – Containerized Full-Stack Campus Platform](./Assignments/CSA10_Software_Engineering_Assignment_3.pdf)
+- [Assignment 4 (CO4) – Testing & DevOps Pipeline](./Assignments/CSA10_Software_Engineering_Assignment_4.pdf)
+- [Assignment 5 (CO5) – Responsible AI & Blockchain Evaluation](./Assignments/CSA10_Software_Engineering_Assignment_5.pdf)
