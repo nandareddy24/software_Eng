@@ -9,3 +9,8 @@
 - [Capstone Report (PDF)](./Smart_Expense_Tracker_Capstone_Report_Filled.pdf)
 - [Capstone Report (DOCX)](./Smart_Expense_Tracker_Capstone_Report_Filled.docx)
 - [Capstone Presentation (PPTX)](./SOFTWARE%20FINAL%20PPT.pptx)
+- [Capstone Presentation Photo](./Capstone_Presentation_Photo.jpg)
+
+## Presentation Photo
+
+![Capstone Presentation Photo](./Capstone_Presentation_Photo.jpg)

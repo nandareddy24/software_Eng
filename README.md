@@ -23,6 +23,7 @@ This repository contains all 10 Software Engineering lab experiments (EXP-01 to 
 - [Capstone Report (PDF)](./Capstone/Smart_Expense_Tracker_Capstone_Report_Filled.pdf)
 - [Capstone Report (DOCX)](./Capstone/Smart_Expense_Tracker_Capstone_Report_Filled.docx)
 - [Capstone Presentation (PPTX)](./Capstone/SOFTWARE%20FINAL%20PPT.pptx)
+- [Capstone Presentation Photo](./Capstone/Capstone_Presentation_Photo.jpg)
 
 ## Assignments (1–5)
 
